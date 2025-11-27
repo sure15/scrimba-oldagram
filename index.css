@@ -93,6 +93,10 @@ section {
   margin-right: 10px;
 }
 
+.actions img:hover {
+  background-color: #ededed;
+}
+
 .likes {
   margin-bottom: 12px;
   font-family: 'Source Sans Pro', sans-serif;
